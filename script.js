@@ -7,7 +7,7 @@
   const composer = document.querySelector("#composer");
   const posts = [];
   const escapeHTML = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
-  const headers = extra => ({ apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, ...extra });
+  const headers = extra => ({ apikey: SUPABASE_KEY, ...extra });
 
   const seedPosts = [
     { created_at:"2026-12-14T12:00:00Z", tag:"A MÍ", title:"Volver a mí.", autor:"SOR", body:"Querido yo:\n\nNo tengo todas las respuestas. Hay días en los que todavía me cuesta entender lo que siento, pero estoy aprendiendo a no abandonarme cada vez que algo duele.\n\nNo tienes que convertirte en alguien distinto para merecer tranquilidad. Solo sigue aquí. Sigue intentando.\n\n— SOR." },
