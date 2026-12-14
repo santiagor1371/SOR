@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="SOR. — Lo que nunca he podido decir. Un archivo personal de palabras, memoria y ruido.">
+  <title>SOR. — Lo que nunca he podido decir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SOR, inicio"><img src="assets/sor-logo.webp" alt="Monograma gótico SOR"></a>
+    <div class="top-center">ARCHIVO PERSONAL <span>✳</span> PALABRAS / RUIDO / EXISTENCIA</div>
+    <a class="top-write" href="#archivo">EXPLORAR ARCHIVO <b>↘</b></a>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-photo" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-meta hero-meta-left">PUBLICACIÓN<br>INDEPENDIENTE</div><div class="hero-meta hero-meta-right">EST. MMXXVI<br>BOGOTÁ, CO</div>
+      <div class="hero-content">
+        <img class="hero-logo" src="assets/sor-logo.webp" alt="SOR">
+        <p class="hero-kicker"><span></span> UN LUGAR PARA LO QUE NO SE DICE <span></span></p>
+        <h1>Lo que nunca<br>he podido <em>decir.</em></h1>
+        <p class="hero-copy">A mí. A ti. A quienes se fueron.<br>Y a todo lo que todavía vive dentro de mí.</p>
+        <button class="write-cta" id="write-link" type="button"><span class="write-icon">✎</span><span><strong>ESCRIBIR</strong><small>UN NUEVO POEMA O ESCRITO</small></span><b>↗</b></button>
+        <a class="scroll-link" href="#manifiesto">DESCUBRIR EL ARCHIVO <span>↓</span></a>
+      </div>
+      <div class="hero-foot"><span>UN ARCHIVO ABIERTO DE COSAS QUE SIGUEN VIVAS.</span><span>01 / SOR</span></div>
+    </section>
+    <section class="manifesto" id="manifiesto">
+      <div class="section-index">[ 001 / MANIFIESTO ]</div>
+      <div class="manifesto-main"><p class="manifesto-big">No escribo para<br>encontrar las palabras<br><em>perfectas.</em></p><p class="manifesto-small">Escribo porque hay cosas que no quiero seguir guardando.<br>Porque a veces decirlo todo es la única forma de seguir.</p><span class="manifesto-sign">— SOR.</span></div>
+      <div class="manifesto-aside">ESTE LUGAR NO<br>TIENE RESPUESTAS.<br>SOLO DEJA<br>LAS PUERTAS ABIERTAS.</div>
+    </section>
+    <section class="archive" id="archivo">
+      <div class="archive-top"><div><span class="eyebrow">TEXTOS, FRAGMENTOS Y OTRAS FORMAS DE DECIR</span><h2>El archivo<span>_</span></h2></div><div class="archive-meta">ORDEN CRONOLÓGICO<br>ACCESO ABIERTO</div></div>
+      <div class="archive-rule"><span>ENTRADAS DISPONIBLES</span><span id="entry-count">01 — 03</span></div>
+      <div id="entries" class="entries" aria-live="polite"></div>
+      <button class="archive-write" id="write-link-bottom" type="button">＋ &nbsp; AÑADIR UN NUEVO ESCRITO</button>
+    </section>
+    <section class="interlude"><div class="interlude-mark">✳</div><p>Hay cosas que no se<br>superan. Se <em>transforman.</em></p><span>UNA NOTA AL MARGEN — SOR</span></section>
+    <section class="closing"><div class="closing-frame"><span class="eyebrow">FIN DE PÁGINA. NO DEL RELATO.</span><p>Si algo de esto<br>también te pertenece,<br><em>quédate un rato.</em></p><span class="closing-signature">SOR.</span></div></section>
+  </main>
+  <footer><a class="footer-brand" href="#"><img src="assets/sor-logo.webp" alt="SOR"></a><span>HECHO DE PALABRAS Y SILENCIO.</span><a href="#archivo">VOLVER AL ARCHIVO <b>↗</b></a></footer>
+  <dialog id="reader" class="reader"><button class="close-reader" aria-label="Cerrar lectura">×</button><div class="reader-inner"><span class="eyebrow" id="reader-meta"></span><h2 id="reader-title"></h2><div id="reader-body" class="reader-body"></div><span class="reader-sign">— SOR.</span></div></dialog>
+  <dialog id="composer" class="composer"><button class="close-composer" aria-label="Cerrar editor">×</button><div class="composer-inner"><span class="eyebrow">UN ESPACIO SOLO PARA TI</span><h2>Escribe sin <em>prisa.</em></h2><p class="private-note">Este borrador se guarda únicamente en este navegador. No se publica en la web.</p><label for="draft-title">TÍTULO</label><input id="draft-title" maxlength="90" placeholder="Ponle un nombre a lo que sientes"><label for="draft-body">LO QUE QUIERAS DECIR</label><textarea id="draft-body" rows="8" placeholder="No tienes que encontrar las palabras perfectas..."></textarea><button id="save-draft" class="save-button">GUARDAR BORRADOR <span>↗</span></button><p id="draft-status" class="draft-status" role="status"></p></div></dialog>
+  <script src="posts.js"></script><script src="script.js"></script>
+  <script>document.querySelector("#write-link-bottom").addEventListener("click", () => document.querySelector("#composer").showModal());</script>
+</body>
+</html>
