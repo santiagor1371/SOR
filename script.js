@@ -1,6 +1,6 @@
 (() => {
   const SUPABASE_URL = "https://nfbzcquvfiscnkpojjhv.supabase.co";
-  const SUPABASE_KEY = "sb_publishable_uiyW8_8hDtOto1kvCLDuOg_2I2TkOW";
+  const SUPABASE_KEY = "sb_publishable_uiyW8_8hDtOto1kvCLDuOg_2I2TkOWG";
   const REST_URL = `${SUPABASE_URL}/rest/v1/posts`;
   const entries = document.querySelector("#entries");
   const reader = document.querySelector("#reader");
